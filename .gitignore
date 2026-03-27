@@ -1,0 +1,19 @@
+# Python bytecode (compiled files)
+__pycache__/
+*.pyc
+
+# Local Database (Don't share your MySQL/SQLite data)
+db.sqlite3
+*.mysql
+
+# Environment secrets (Don't share your passwords!)
+.env
+
+# Virtual Environment
+v_env/
+venv/
+env/
+
+# IDE files
+.vscode/
+.idea/
